@@ -2,5 +2,5 @@
 
 
 
-CI/CD Integration: GitHub Webhook + Jenkins Pipeline.
+CI/CD Integration: GitHub Webhook + Jenkins Pipeline
 
